@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE = (import.meta.env.VITE_API_URL || 'https://datalens-ai-backend.onrender.com').replace(/\/+$/, '');
+const API_BASE = (import.meta.env.VITE_API_URL || 'https://data-backend-rsnx.onrender.com/').replace(/\/+$/, '');
 
 export const apiClient = axios.create({
   baseURL: `${API_BASE}/api`,

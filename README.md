@@ -31,7 +31,7 @@ This project is configured for one-click Netlify deployment via [`netlify.toml`]
    - **Build command:** `npm run build`
    - **Publish directory:** `dist`
 5. Set environment variable in Netlify dashboard:
-   - `VITE_API_URL` → your Render backend URL (e.g. `https://datalens-ai-backend.onrender.com`)
+   - `VITE_API_URL` → your Render backend URL (e.g. `https://data-backend-rsnx.onrender.com/`)
 6. Click **Deploy site**.
 
 ---
@@ -40,7 +40,7 @@ This project is configured for one-click Netlify deployment via [`netlify.toml`]
 
 | Variable | Purpose | Example |
 |---|---|---|
-| `VITE_API_URL` | Backend API base URL | `https://datalens-ai-backend.onrender.com` |
+| `VITE_API_URL` | Backend API base URL | `https://data-backend-rsnx.onrender.com/` |
 
 Set in Netlify dashboard under **Site settings → Environment variables**.
 

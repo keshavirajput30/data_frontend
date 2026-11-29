@@ -5,7 +5,7 @@
 
 [build.environment]
   NODE_VERSION = "22"
-  VITE_API_URL = "https://datalens-ai-backend.onrender.com"
+  VITE_API_URL = "https://data-backend-rsnx.onrender.com/"
 
 # SPA fallback — all routes go to index.html so React Router works
 [[redirects]]
