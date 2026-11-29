@@ -1,0 +1,33 @@
+# ============================================================
+# DataLens AI Frontend — .gitignore
+# ============================================================
+
+# Build output
+dist/
+.vite/
+.vite-temp/
+
+# Dependencies
+node_modules/
+
+# Local env files (keep .env.production in git so Netlify picks it up,
+# but never commit secrets/keys)
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript cache
+*.tsbuildinfo
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/settings.json
+*.swp
+*~
