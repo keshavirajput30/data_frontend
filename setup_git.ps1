@@ -2,13 +2,12 @@
 # Run: powershell -ExecutionPolicy Bypass -File .\setup_git.ps1
 #
 # BEFORE RUNNING: Create an empty GitHub repo at https://github.com/new
-# Name it: datalens-ai-frontend  (no README, no .gitignore)
-# Then update $REMOTE below if you used a different repo name.
+# (no README, no .gitignore)
 
 $GIT_NAME  = "Keshavi Rajput"
 $GIT_EMAIL = "keshavirajput30@gmail.com"
 $GH_USER   = "keshavirajput30"
-$REMOTE    = "https://github.com/keshavirajput30/datalens-ai-frontend.git"
+$REMOTE    = "https://github.com/keshavirajput30/data_frontend.git"
 
 # Locate git.exe
 $GIT = "C:\Users\kesha_r4p8\AppData\Local\Programs\Git\cmd\git.exe"
